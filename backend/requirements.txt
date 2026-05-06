@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pandas
+scikit-learn
+joblib
+python-multipart
+pydantic
+numpy
+sqlalchemy
+asyncpg
+python-docx
+python-pptx
+pypdf
